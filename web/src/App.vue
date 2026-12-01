@@ -575,7 +575,8 @@ onMounted(() => {
   if (!route) return;
   if (joined.value) connect();
   if (player) frame = requestAnimationFrame(animate);
-  driveTimer = setInterval(sendDrive, 50);
+  // One drive per servo period (20 ms), so the turret gets a fresh angle every pulse
+  driveTimer = setInterval(sendDrive, 20);
   clockTimer = setInterval(() => {
     now.value = Date.now();
   }, 50);
