@@ -1,0 +1,24 @@
+"""Game and network constants defined by plan.md."""
+
+TANK_IDS = (1, 2)
+INVALID_ADDRESS_CLOSE_CODE = 4000
+REPLACED_CONNECTION_CLOSE_CODE = 4001
+MAX_HP = 5
+MAX_AMMO = 10
+WIN_KILLS = 5
+COUNTDOWN_MS = 3_000
+MATCH_MS = 180_000
+PING_INTERVAL_MS = 1_000
+CONNECTION_TIMEOUT_MS = 3_000
+WEB_STATE_INTERVAL_MS = 200
+DRIVE_TIMEOUT_MS = 300
+FIRE_COOLDOWN_MS = 1_000
+HIT_WINDOW_MS = 1_000
+RESPAWN_MS = 5_000
+SPAWN_PROTECTION_MS = 3_000
+AMMO_REFILL_MS = 3_000
+SHOT_COUNT = 16
+# Logging only: heartbeats slower than this are logged as warnings, and drive
+# changes are logged at most once per interval for each tank.
+SLOW_RTT_MS = 200
+DRIVE_LOG_INTERVAL_MS = 500
